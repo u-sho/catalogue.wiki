@@ -30,3 +30,8 @@ Welcome to the catalogue wiki!
 - 和書DBは国会図書館を利用予定
 - bibTeX データはできる限り出版社・学会等の書籍ページのURLからとる
 - CSV のフォーマットを丁寧にドキュメント化
+
+## 画面イメージ
+
+![IMG_4371](https://user-images.githubusercontent.com/26079835/180569754-b79b5187-e78d-4ce4-85f6-114d51d19abf.jpg)
+
